@@ -70,6 +70,12 @@
 Ты — Opus 5.5, эффорт High. Прочитай файл Model_Eval/TASK.md и выполни задание из него полностью. Результат сохрани в файл Model_Eval/results/Opus_High.md. Другие файлы репозитория не меняй и ничего не коммить.
 ```
 
+## 11. Gemini Hydrogen High
+
+```text
+Ты — Gemini Hydrogen, эффорт High. Прочитай файл Model_Eval/TASK.md и выполни задание из него полностью. Результат сохрани в файл Model_Eval/results/Gemini_Hydrogen_High.md. Другие файлы репозитория не меняй и ничего не коммить.
+```
+
 ---
 
 ## После запусков
